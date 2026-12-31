@@ -6,9 +6,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/omni_a15.mk
+    $(LOCAL_DIR)/omni_gta9.mk
 
 COMMON_LUNCH_CHOICES := \
-    omni_a15-user \
-    omni_a15-userdebug \
-    omni_a15-eng
+    omni_gta9-user \
+    omni_gta9-userdebug \
+    omni_gta9-eng
