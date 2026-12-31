@@ -12,18 +12,18 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit some common Omni stuff.
 $(call inherit-product, vendor/omni/config/common.mk)
 
-# Inherit from a15 device
-$(call inherit-product, device/samsung/a15/device.mk)
+# Inherit from gta9 device
+$(call inherit-product, device/samsung/gta9/device.mk)
 
-PRODUCT_DEVICE := a15
-PRODUCT_NAME := omni_a15
+PRODUCT_DEVICE := gta9
+PRODUCT_NAME := omni_gta9
 PRODUCT_BRAND := samsung
-PRODUCT_MODEL := SM-A155F
+PRODUCT_MODEL := SM-X115
 PRODUCT_MANUFACTURER := samsung
 
 PRODUCT_GMS_CLIENTID_BASE := android-samsung
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    PRIVATE_BUILD_DESC="a15nsxx-user 12 SP1A.210812.016 A155FXXU6CYE3 release-keys"
+    PRIVATE_BUILD_DESC="gta9xx-user 16 BP2A.250605.031.A3 X115XXSADZF2 release-keys"
 
-BUILD_FINGERPRINT := samsung/a15nsxx/a15:12/SP1A.210812.016/A155FXXU6CYE3:user/release-keys
+BUILD_FINGERPRINT := samsung/gta9xx/gta9:16/BP2A.250605.031.A3/X115XXSADZF2:user/release-keys
