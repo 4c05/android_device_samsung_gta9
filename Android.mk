@@ -7,6 +7,6 @@
 
 LOCAL_PATH := $(call my-dir)
 
-ifeq ($(TARGET_DEVICE),a15)
+ifeq ($(TARGET_DEVICE),gta9)
 include $(call all-subdir-makefiles,$(LOCAL_PATH))
 endif
