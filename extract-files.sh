@@ -8,7 +8,7 @@
 
 set -e
 
-DEVICE=a15
+DEVICE=gta9
 VENDOR=samsung
 
 # Load extract_utils and do some sanity checks
