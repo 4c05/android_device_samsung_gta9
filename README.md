@@ -1,4 +1,4 @@
-# Android device tree for samsung SM-A155F (a15)
+# Android device tree for samsung SM-X115 (gta9)
 
 ```
 #
