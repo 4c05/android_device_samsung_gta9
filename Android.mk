@@ -1,15 +1,5 @@
-#
-# Copyright (C) 2025 The Android Open Source Project
-# Copyright (C) 2025 SebaUbuntu's TWRP device tree generator
-#
-# SPDX-License-Identifier: Apache-2.0
-#
+LOCAL_PATH := $(call my-dir)
 
-LOCAL_PATH := device/samsung/gta9
-
-# Dynamic Partitions
-
-# FastbootD
-PRODUCT_PACKAGES += \
-    android.hardware.fastboot@1.1-impl-mock \
-    fastbootd
+ifeq ($(TARGET_DEVICE),gta9)
+include $(call all-makefiles-under,$(LOCAL_PATH))
+endif
